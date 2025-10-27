@@ -1,1 +1,20 @@
 
+print('IMC')
+peso=int(input('informe seu peso:'))
+alturaprint('=float(input('informe sua altura:'))
+altura2=altura*altura
+resulotado=peso/altura2
+print(f'0imc é:  {resultado}')
+match resultado:
+    case imc if imc < 18.5:
+        print('situação:baixo do peso')
+    case imc if 18.5<imc<24.9:
+        print('situação:peso normal')
+    case imc if 25<= imc< 29.9:
+        print('situação:sobre peso')
+    case imc if 30<= imc <34.9:
+        print('sitiuação:obesidade grau 1')
+    case imc if 35 <= imc < 39.9:
+        print('situação:grau 2')
+    case_:
+        print('situação obesidade grau 3 (mórbida)')
